@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "fixen",
+      "camelcase": "Fixen",
+      "title": "Fixen",
+      "scope": "source.fixen",
+      "file-types": [
+        "fix"
+      ],
+      "injection-regex": "^fixen$",
+      "class-name": "TreeSitterFixen"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Fixed-point programming language implemented by PLILab@NUS",
+    "authors": [
+      {
+        "name": "Brian Sze Kai Cheong",
+        "email": "brian.cheong@fixen-lang.org",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/SKCheongBrian/tree-sitter-fixen",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
